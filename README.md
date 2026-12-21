@@ -210,6 +210,10 @@ If you have the older GL/EL range such as the GL2000.
 
  * https://github.com/netmindz/balboa_GL_ML_spa_control - A sensor app connecting to Home Assistant and protocol reverse engineering
 
+If you have a Sundance Series 880 from before 2016 (no RS-485; the panel talks to the controller over a clocked 2×5 ribbon bus on J7), this gem does not apply.
+
+ * https://github.com/lmaertin/sundance-legacy-panel-decoder - Protocol decoder and a Raspberry Pi Pico 2 W bridge to Home Assistant/MQTT
+
 ## Thanks
 
  * @garbled1 for figuring out the checksums
